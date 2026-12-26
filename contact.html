@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Tooba Fatima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a class="logo" href="index.html">Tooba<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+        <button class="menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<section class="page">
+    <h1 class="page-title">Contact <span>Me</span></h1>
+    <p class="section-description">Have a project or opportunity? Send a message or connect with me online.</p>
+    <div class="contact-grid">
+        <div class="contact-info">
+            <h2>Let's Connect</h2>
+            <p><strong>Email</strong><br>toobasyeda766@gmail.com</p>
+            <p><strong>Phone</strong><br>03481255960</p>
+            <p><strong>Location</strong><br>Karachi, Pakistan</p>
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer">Behance</a>
+            </div>
+        </div>
+        <form class="contact-form" action="mailto:toobasyeda766@gmail.com" method="post" enctype="text/plain">
+            <label for="name">Name</label>
+            <input id="name" name="Name" type="text" required>
+            <label for="email">Email</label>
+            <input id="email" name="Email" type="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="Message" required></textarea>
+            <button class="btn" type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>© 2026 Tooba Fatima | Personal Portfolio</footer>
+<script src="script.js"></script>
+</body>
+</html>
